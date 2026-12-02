@@ -32,6 +32,7 @@ export const translations = {
 		// セクション見出し
 		'section.profile': 'プロフィール',
 		'section.hobby': '趣味',
+		'section.books': '私の読んだ本まとめ',
 		'section.camera': '撮影機材',
 		'section.works': '作品紹介',
 		'section.links': '各リンク',
@@ -102,6 +103,12 @@ export const translations = {
 		'hobby.shrine': '社寺巡り',
 		'hobby.filmCamera': 'フィルムカメラ',
 
+		// 読んだ本まとめ
+		'books.title': 'しおり（読書記録）',
+		'books.description': 'これまでに読んだ本の感想や記録をまとめているサイトです',
+		'books.note': '※過去に読んだ本も記載しているため、読了日が重複している場合があります',
+		'books.openAria': 'しおり（読書記録） を新しいタブで開く',
+
 		// 撮影機材
 		'camera.smartphone': 'スマホ',
 		'camera.digital': 'デジカメ',
@@ -135,6 +142,7 @@ export const translations = {
 		// セクション見出し
 		'section.profile': 'Profile',
 		'section.hobby': 'Hobbies',
+		'section.books': 'Books I Have Read',
 		'section.camera': 'Camera Gear',
 		'section.works': 'Featured Work',
 		'section.links': 'Links',
@@ -204,6 +212,12 @@ export const translations = {
 		'hobby.game': 'Video games',
 		'hobby.shrine': 'Visiting shrines and temples',
 		'hobby.filmCamera': 'Film photography',
+
+		// 読んだ本まとめ
+		'books.title': 'Shiori (Reading Log)',
+		'books.description': 'A site where I keep notes and thoughts on the books I have read',
+		'books.note': '* Books read in the past are also listed, so some finish dates may overlap.',
+		'books.openAria': 'Open Shiori (Reading Log) in a new tab',
 
 		// 撮影機材
 		'camera.smartphone': 'Smartphones',

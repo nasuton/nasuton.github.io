@@ -1,23 +1,23 @@
 [
   {
-    "title": "Pythonであいまい検索を実装する&lt;TF-IDF + コサイン類似度 ver. >",
-    "url": "https://nasuton.net/blog/fuzzysearch_tf-idf_cosinesimilarity_python/",
-    "date": "2026-09-15T09:00:00",
-    "excerpt": "以前、C#であいまい検索について記事を書きましたが、今回はPythonでTF-IDF + コサイン類似度の方法であいまい &#8230; \n",
-    "thumb": "https://nasuton.net/blog/wp-content/uploads/2026/09/サムネイル画像149.jpg"
+    "title": "Pythonのバージョンアップに伴う仕様変更",
+    "url": "https://nasuton.net/blog/changes_specifications_python_versionup/",
+    "date": "2026-12-01T09:00:00",
+    "excerpt": "これまでいくつかの記事でPythonの内容を執筆してきましたが、そういえばPythonのバージョンって今どうなっているだろうかと疑問に思い、調べたことがきっかとなります 各バージョンのEOL まず始め",
+    "thumb": "https://nasuton.net/blog/wp-content/uploads/2026/12/Thumbnail154.png"
   },
   {
-    "title": "Rust言語をはじめてさわる",
-    "url": "https://nasuton.net/blog/rust_verification/",
-    "date": "2026-09-08T09:00:00",
-    "excerpt": "これまで様々な言語をさわってきましたが、今回は比較的新しいRustにさわってみます内容としてはあまり初歩的なこと(プロジ &#8230; \n",
-    "thumb": "https://nasuton.net/blog/wp-content/uploads/2026/09/サムネイル画像146.jpg"
+    "title": "Pythonでpandasを使用する際に困ったこと",
+    "url": "https://nasuton.net/blog/problems_usingpandas_python/",
+    "date": "2026-11-24T09:00:00",
+    "excerpt": "pandasのでしようとしたところ「ImportError: Missing optional dependency &#8216;openpyxl&#8217;. Use pip or conda ",
+    "thumb": "https://nasuton.net/blog/wp-content/uploads/2026/11/Thumbnail150.png"
   },
   {
-    "title": "Pythonで非同期処理を実装する",
-    "url": "https://nasuton.net/blog/asynchronous_processing_python/",
-    "date": "2026-09-01T09:00:00",
-    "excerpt": "これまでC++、Kotlinといった言語で非同期処理について記載してきましたが、今回はPythonでの非同期処理について &#8230; \n",
-    "thumb": "https://nasuton.net/blog/wp-content/uploads/2026/09/サムネイル画像145.jpg"
+    "title": "Python経由でBlueskyに自動投稿する",
+    "url": "https://nasuton.net/blog/automatically_post_bluesky/",
+    "date": "2026-11-17T09:00:00",
+    "excerpt": "Python(tweepy経由)でX(旧Twitter)に対して自動で投稿する仕組みを自作して運用していましたが、ついで他のSNSにも同じようにできないかと考えて調べた結果、atprotoというパッケ",
+    "thumb": "https://nasuton.net/blog/wp-content/uploads/2026/11/Thumbnail153.png"
   }
 ]
